@@ -1,16 +1,31 @@
-## Hi there 👋
+# Muhammad Umar
 
-<!--
-**MohammadUmar-001/MohammadUmar-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**UI/UX Designer and Full-Stack Developer | Founder, Devziner Studio**
 
-Here are some ideas to get you started:
+I design and build AI SaaS products, web apps and brand identities. 5+ years of experience and 500+ projects delivered for clients and my own products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- AI SaaS products and dashboards
+- Web apps with React, Next.js and TypeScript
+- UI/UX design systems in Figma
+- Brand identity and visual design
+
+## Live products
+
+- **SendVault** - free secure file sharing: https://sendvault.online
+- **AISplashed** - free AI image gallery: https://aisplashed.com
+- **Bentory** - free bento grid generator: https://bentory.pages.dev
+- **Flowlancerr** - freelancer dashboard for invoices, clients and projects
+- **ClipsDown** - free social video downloader
+
+## Tech stack
+
+TypeScript, React, Next.js, Vite, Supabase, Cloudflare Pages, Figma
+
+## Connect
+
+- Portfolio: https://devzinerstudio.com/our-work
+- LinkedIn: https://www.linkedin.com/in/umarrgraphics
+- Behance: https://www.behance.net/umarrgraphics
+- Instagram: https://www.instagram.com/umarr.graphics
