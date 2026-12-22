@@ -27,5 +27,4 @@ TypeScript, React, Next.js, Vite, Supabase, Cloudflare Pages, Figma
 
 - Portfolio: https://devzinerstudio.com/our-work
 - LinkedIn: https://www.linkedin.com/in/umarrgraphics
-- Behance: https://www.behance.net/umarrgraphics
 - Instagram: https://www.instagram.com/umarr.graphics
